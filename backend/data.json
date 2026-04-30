@@ -1,0 +1,667 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "date": "2026-04-30",
+      "text": "ITPD",
+      "username": "Jaswanth",
+      "time": "09:30",
+      "type": "Meeting",
+      "recurrence": "daily",
+      "duration": 30,
+      "created_at": "2026-04-27T09:31:26.241Z",
+      "updated_at": "2026-04-30T10:14:05.910Z",
+      "course": "CS3201",
+      "description": "group discussion",
+      "status": "approved"
+    },
+    {
+      "id": 3,
+      "date": "2026-04-27",
+      "text": "admin event",
+      "username": "admin",
+      "time": "04:03",
+      "type": "Class",
+      "recurrence": "none",
+      "duration": 60,
+      "created_at": "2026-04-27T10:21:56.754Z",
+      "updated_at": "2026-04-30T10:14:03.130Z",
+      "status": "rejected"
+    },
+    {
+      "id": 4,
+      "date": "2026-04-30",
+      "text": "hackathon",
+      "username": "Jaswanth",
+      "time": "09:35",
+      "type": "Workshop",
+      "course": "",
+      "description": "",
+      "recurrence": "none",
+      "duration": 60,
+      "audience": "all",
+      "status": "pending",
+      "created_at": "2026-04-30T05:51:03.826Z",
+      "updated_at": "2026-04-30T05:51:03.826Z"
+    },
+    {
+      "id": 5,
+      "date": "2026-05-09",
+      "text": "PW",
+      "username": "admin",
+      "time": "10:00",
+      "type": "Workshop",
+      "course": "",
+      "description": "",
+      "recurrence": "none",
+      "duration": 120,
+      "audience": "all",
+      "status": "approved",
+      "created_at": "2026-04-30T10:18:54.123Z",
+      "updated_at": "2026-04-30T10:18:54.123Z"
+    },
+    {
+      "id": 6,
+      "date": "2026-05-09",
+      "text": "Webtech",
+      "username": "admin",
+      "time": "11:00",
+      "type": "Exam",
+      "course": "",
+      "description": "",
+      "recurrence": "none",
+      "duration": 60,
+      "audience": "all",
+      "status": "approved",
+      "created_at": "2026-04-30T10:19:22.052Z",
+      "updated_at": "2026-04-30T10:19:22.052Z"
+    }
+  ],
+  "meetings": [
+    {
+      "id": 1,
+      "title": "Student",
+      "description": "",
+      "date": "2026-05-05",
+      "time": "09:00",
+      "username": "Jaswanth",
+      "participants": "",
+      "meeting_link": "",
+      "course": "",
+      "audience": "all",
+      "created_at": "2026-04-30T10:26:13.175Z",
+      "updated_at": "2026-04-30T10:26:13.175Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "username": "admin",
+      "message": "Event created: revanth on 2026-04-27",
+      "created_at": "2026-04-27T06:46:29.371Z"
+    },
+    {
+      "id": 2,
+      "username": "system",
+      "message": "Holiday added: revanthhhhh (2026-04-28)",
+      "created_at": "2026-04-27T06:47:46.633Z"
+    },
+    {
+      "id": 3,
+      "username": "yashwanth",
+      "message": "Event created: pikkutunnav gaa on 2026-04-27",
+      "created_at": "2026-04-27T06:49:04.105Z"
+    },
+    {
+      "id": 4,
+      "username": "yashwanth",
+      "message": "Conflict detected for pikkutunnav gaa at 23:43 on 2026-04-27",
+      "created_at": "2026-04-27T06:49:04.105Z"
+    },
+    {
+      "id": 5,
+      "username": "yashwanth",
+      "message": "Meeting scheduled: hello event on 2026-04-30 22:33",
+      "created_at": "2026-04-27T06:50:42.545Z"
+    },
+    {
+      "id": 6,
+      "username": "yashwanth",
+      "message": "Event created: revanth pelli on 2026-04-30",
+      "created_at": "2026-04-27T06:56:26.468Z"
+    },
+    {
+      "id": 7,
+      "username": "yashwanth",
+      "message": "Event deleted: revanth pelli",
+      "created_at": "2026-04-27T06:57:06.495Z"
+    },
+    {
+      "id": 8,
+      "username": "admin",
+      "message": "Event updated: hello event",
+      "created_at": "2026-04-27T06:57:46.334Z"
+    },
+    {
+      "id": 9,
+      "username": "yashwanth",
+      "message": "Meeting scheduled: challl on 2026-04-30 22:15",
+      "created_at": "2026-04-27T06:58:58.923Z"
+    },
+    {
+      "id": 10,
+      "username": "admin",
+      "message": "Event updated: hello event",
+      "created_at": "2026-04-27T07:00:13.734Z"
+    },
+    {
+      "id": 11,
+      "username": "yashwanth",
+      "message": "Event deleted: pikkutunnav gaa",
+      "created_at": "2026-04-27T09:16:13.239Z"
+    },
+    {
+      "id": 12,
+      "username": "admin",
+      "message": "Event deleted: hello event",
+      "created_at": "2026-04-27T09:16:17.636Z"
+    },
+    {
+      "id": 13,
+      "username": "yashwanth",
+      "message": "Meeting cancelled: challl",
+      "created_at": "2026-04-27T09:22:18.612Z"
+    },
+    {
+      "id": 14,
+      "username": "system",
+      "message": "Holiday added: sankranti (2026-05-01)",
+      "created_at": "2026-04-27T09:23:23.021Z"
+    },
+    {
+      "id": 15,
+      "username": "Jaswanth",
+      "message": "Event created: z on 2026-04-27",
+      "created_at": "2026-04-27T09:31:26.242Z"
+    },
+    {
+      "id": 16,
+      "username": "Jaswanth",
+      "message": "Meeting scheduled: sxsc on 2026-04-27 03:46",
+      "created_at": "2026-04-27T09:32:06.260Z"
+    },
+    {
+      "id": 17,
+      "username": "Jaswanth",
+      "message": "Event created: cs on 2026-04-27",
+      "created_at": "2026-04-27T09:33:33.084Z"
+    },
+    {
+      "id": 18,
+      "username": "admin",
+      "message": "Event created: admin event on 2026-04-27",
+      "created_at": "2026-04-27T10:21:56.755Z"
+    },
+    {
+      "id": 19,
+      "username": "Jaswanth",
+      "message": "Event updated: ITPD",
+      "created_at": "2026-04-30T05:44:13.958Z"
+    },
+    {
+      "id": 20,
+      "username": "Jaswanth",
+      "message": "Event submitted for approval: hackathon on 2026-04-30",
+      "created_at": "2026-04-30T05:51:03.827Z"
+    },
+    {
+      "id": 21,
+      "username": "system",
+      "message": "Holiday added: diwali (2026-05-01)",
+      "created_at": "2026-04-30T05:56:32.270Z"
+    },
+    {
+      "id": 22,
+      "username": "Jaswanth",
+      "message": "shedule a meeting",
+      "created_at": "2026-04-30T06:22:55.824Z"
+    },
+    {
+      "id": 23,
+      "username": "admin",
+      "message": "Event approved: admin event",
+      "created_at": "2026-04-30T06:23:32.613Z"
+    },
+    {
+      "id": 24,
+      "username": "admin",
+      "message": "Event approved: admin event",
+      "created_at": "2026-04-30T06:23:33.607Z"
+    },
+    {
+      "id": 25,
+      "username": "admin",
+      "message": "Event approved: admin event",
+      "created_at": "2026-04-30T06:23:33.825Z"
+    },
+    {
+      "id": 26,
+      "username": "admin",
+      "message": "Event approved: admin event",
+      "created_at": "2026-04-30T06:23:47.454Z"
+    },
+    {
+      "id": 27,
+      "username": "yashwanth",
+      "message": "Event created: jhjk on 2026-04-30",
+      "created_at": "2026-04-30T09:57:34.344Z"
+    },
+    {
+      "id": 28,
+      "username": "Jaswanth",
+      "message": "Meeting cancelled: sxsc",
+      "created_at": "2026-04-30T09:58:50.373Z"
+    },
+    {
+      "id": 29,
+      "username": "Jaswanth",
+      "message": "Event deleted: cs",
+      "created_at": "2026-04-30T09:59:02.288Z"
+    },
+    {
+      "id": 30,
+      "username": "yashwanth",
+      "message": "Event deleted: jhjk",
+      "created_at": "2026-04-30T09:59:30.569Z"
+    },
+    {
+      "id": 31,
+      "username": "yashwanth",
+      "message": "Meeting cancelled: hello event",
+      "created_at": "2026-04-30T09:59:32.404Z"
+    },
+    {
+      "id": 32,
+      "username": "admin",
+      "message": "Event approved: admin event",
+      "created_at": "2026-04-30T10:13:54.186Z"
+    },
+    {
+      "id": 33,
+      "username": "admin",
+      "message": "Event approved: admin event",
+      "created_at": "2026-04-30T10:13:55.015Z"
+    },
+    {
+      "id": 34,
+      "username": "admin",
+      "message": "Event approved: admin event",
+      "created_at": "2026-04-30T10:13:55.230Z"
+    },
+    {
+      "id": 35,
+      "username": "admin",
+      "message": "Event approved: admin event",
+      "created_at": "2026-04-30T10:13:55.446Z"
+    },
+    {
+      "id": 36,
+      "username": "admin",
+      "message": "Event rejected: admin event",
+      "created_at": "2026-04-30T10:14:03.131Z"
+    },
+    {
+      "id": 37,
+      "username": "Jaswanth",
+      "message": "Event approved: ITPD",
+      "created_at": "2026-04-30T10:14:05.911Z"
+    },
+    {
+      "id": 38,
+      "username": "system",
+      "message": "Holiday deleted: diwali (2026-05-01)",
+      "created_at": "2026-04-30T10:16:43.870Z"
+    },
+    {
+      "id": 39,
+      "username": "system",
+      "message": "Holiday added: diwali (2026-05-01)",
+      "created_at": "2026-04-30T10:16:55.141Z"
+    },
+    {
+      "id": 40,
+      "username": "system",
+      "message": "Holiday deleted: revanthhhhh (2026-04-28)",
+      "created_at": "2026-04-30T10:17:17.692Z"
+    },
+    {
+      "id": 41,
+      "username": "system",
+      "message": "Holiday deleted: sankranti (2026-05-01)",
+      "created_at": "2026-04-30T10:17:28.889Z"
+    },
+    {
+      "id": 42,
+      "username": "admin",
+      "message": "Event created: PW on 2026-05-09",
+      "created_at": "2026-04-30T10:18:54.125Z"
+    },
+    {
+      "id": 43,
+      "username": "admin",
+      "message": "Event created: Webtech on 2026-05-09",
+      "created_at": "2026-04-30T10:19:22.053Z"
+    },
+    {
+      "id": 44,
+      "username": "Jaswanth",
+      "message": "Meeting scheduled: Student on 2026-05-05 09:00",
+      "created_at": "2026-04-30T10:26:13.176Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "Jaswanth",
+      "password": "123",
+      "role": "faculty"
+    },
+    {
+      "id": 3,
+      "username": "Revanth",
+      "password": "123",
+      "role": "student"
+    },
+    {
+      "id": 4,
+      "username": "yashwanth",
+      "password": "123",
+      "role": "student"
+    }
+  ],
+  "semester": {
+    "start": null,
+    "end": null,
+    "holidays": [
+      {
+        "id": 3,
+        "date": "2026-05-01",
+        "label": "diwali"
+      }
+    ]
+  },
+  "logs": [
+    {
+      "id": 1,
+      "action": "Update Event",
+      "username": "Jaswanth",
+      "details": "Updated event ITPD (status: approved)",
+      "created_at": "2026-04-30T05:44:13.958Z"
+    },
+    {
+      "id": 2,
+      "action": "Login",
+      "username": "Jaswanth",
+      "details": "User logged in as faculty",
+      "created_at": "2026-04-30T05:49:18.229Z"
+    },
+    {
+      "id": 3,
+      "action": "Submit Event",
+      "username": "Jaswanth",
+      "details": "Submitted event hackathon for approval",
+      "created_at": "2026-04-30T05:51:03.827Z"
+    },
+    {
+      "id": 4,
+      "action": "Export Data",
+      "username": "system",
+      "details": "Exported full application data",
+      "created_at": "2026-04-30T05:51:27.221Z"
+    },
+    {
+      "id": 5,
+      "action": "Login",
+      "username": "yashwanth",
+      "details": "User logged in as student",
+      "created_at": "2026-04-30T05:55:25.012Z"
+    },
+    {
+      "id": 6,
+      "action": "Add Holiday",
+      "username": "system",
+      "details": "Holiday added: diwali on 2026-05-01",
+      "created_at": "2026-04-30T05:56:32.271Z"
+    },
+    {
+      "id": 7,
+      "action": "Login",
+      "username": "Jaswanth",
+      "details": "User logged in as faculty",
+      "created_at": "2026-04-30T06:04:58.200Z"
+    },
+    {
+      "id": 8,
+      "action": "Login",
+      "username": "admin",
+      "details": "User logged in as admin",
+      "created_at": "2026-04-30T06:21:03.152Z"
+    },
+    {
+      "id": 9,
+      "action": "Announcement",
+      "username": "system",
+      "details": "Sent announcement to faculty: shedule a meeting",
+      "created_at": "2026-04-30T06:22:55.826Z"
+    },
+    {
+      "id": 10,
+      "action": "Approve Event",
+      "username": "admin",
+      "details": "Approved event admin event",
+      "created_at": "2026-04-30T06:23:32.613Z"
+    },
+    {
+      "id": 11,
+      "action": "Approve Event",
+      "username": "admin",
+      "details": "Approved event admin event",
+      "created_at": "2026-04-30T06:23:33.609Z"
+    },
+    {
+      "id": 12,
+      "action": "Approve Event",
+      "username": "admin",
+      "details": "Approved event admin event",
+      "created_at": "2026-04-30T06:23:33.826Z"
+    },
+    {
+      "id": 13,
+      "action": "Approve Event",
+      "username": "admin",
+      "details": "Approved event admin event",
+      "created_at": "2026-04-30T06:23:47.455Z"
+    },
+    {
+      "id": 14,
+      "action": "Login",
+      "username": "Jaswanth",
+      "details": "User logged in as faculty",
+      "created_at": "2026-04-30T09:49:05.587Z"
+    },
+    {
+      "id": 15,
+      "action": "Login",
+      "username": "yashwanth",
+      "details": "User logged in as student",
+      "created_at": "2026-04-30T09:55:00.310Z"
+    },
+    {
+      "id": 16,
+      "action": "Login",
+      "username": "admin",
+      "details": "User logged in as admin",
+      "created_at": "2026-04-30T09:55:18.099Z"
+    },
+    {
+      "id": 17,
+      "action": "Login",
+      "username": "yashwanth",
+      "details": "User logged in as student",
+      "created_at": "2026-04-30T09:56:02.232Z"
+    },
+    {
+      "id": 18,
+      "action": "Create Event",
+      "username": "yashwanth",
+      "details": "Created event jhjk",
+      "created_at": "2026-04-30T09:57:34.345Z"
+    },
+    {
+      "id": 19,
+      "action": "Delete Meeting",
+      "username": "Jaswanth",
+      "details": "Cancelled meeting sxsc",
+      "created_at": "2026-04-30T09:58:50.374Z"
+    },
+    {
+      "id": 20,
+      "action": "Delete Event",
+      "username": "Jaswanth",
+      "details": "Deleted event cs",
+      "created_at": "2026-04-30T09:59:02.288Z"
+    },
+    {
+      "id": 21,
+      "action": "Delete Event",
+      "username": "yashwanth",
+      "details": "Deleted event jhjk",
+      "created_at": "2026-04-30T09:59:30.570Z"
+    },
+    {
+      "id": 22,
+      "action": "Delete Meeting",
+      "username": "yashwanth",
+      "details": "Cancelled meeting hello event",
+      "created_at": "2026-04-30T09:59:32.405Z"
+    },
+    {
+      "id": 23,
+      "action": "Login",
+      "username": "Jaswanth",
+      "details": "User logged in as faculty",
+      "created_at": "2026-04-30T10:03:03.724Z"
+    },
+    {
+      "id": 24,
+      "action": "Login",
+      "username": "admin",
+      "details": "User logged in as admin",
+      "created_at": "2026-04-30T10:11:21.553Z"
+    },
+    {
+      "id": 25,
+      "action": "Approve Event",
+      "username": "admin",
+      "details": "Approved event admin event",
+      "created_at": "2026-04-30T10:13:54.187Z"
+    },
+    {
+      "id": 26,
+      "action": "Approve Event",
+      "username": "admin",
+      "details": "Approved event admin event",
+      "created_at": "2026-04-30T10:13:55.016Z"
+    },
+    {
+      "id": 27,
+      "action": "Approve Event",
+      "username": "admin",
+      "details": "Approved event admin event",
+      "created_at": "2026-04-30T10:13:55.231Z"
+    },
+    {
+      "id": 28,
+      "action": "Approve Event",
+      "username": "admin",
+      "details": "Approved event admin event",
+      "created_at": "2026-04-30T10:13:55.448Z"
+    },
+    {
+      "id": 29,
+      "action": "Reject Event",
+      "username": "admin",
+      "details": "Rejected event admin event",
+      "created_at": "2026-04-30T10:14:03.131Z"
+    },
+    {
+      "id": 30,
+      "action": "Approve Event",
+      "username": "Jaswanth",
+      "details": "Approved event ITPD",
+      "created_at": "2026-04-30T10:14:05.912Z"
+    },
+    {
+      "id": 31,
+      "action": "Delete Holiday",
+      "username": "system",
+      "details": "Deleted holiday diwali on 2026-05-01",
+      "created_at": "2026-04-30T10:16:43.871Z"
+    },
+    {
+      "id": 32,
+      "action": "Add Holiday",
+      "username": "system",
+      "details": "Holiday added: diwali on 2026-05-01",
+      "created_at": "2026-04-30T10:16:55.141Z"
+    },
+    {
+      "id": 33,
+      "action": "Delete Holiday",
+      "username": "system",
+      "details": "Deleted holiday revanthhhhh on 2026-04-28",
+      "created_at": "2026-04-30T10:17:17.693Z"
+    },
+    {
+      "id": 34,
+      "action": "Delete Holiday",
+      "username": "system",
+      "details": "Deleted holiday sankranti on 2026-05-01",
+      "created_at": "2026-04-30T10:17:28.889Z"
+    },
+    {
+      "id": 35,
+      "action": "Create Event",
+      "username": "admin",
+      "details": "Created event PW",
+      "created_at": "2026-04-30T10:18:54.126Z"
+    },
+    {
+      "id": 36,
+      "action": "Create Event",
+      "username": "admin",
+      "details": "Created event Webtech",
+      "created_at": "2026-04-30T10:19:22.054Z"
+    },
+    {
+      "id": 37,
+      "action": "Login",
+      "username": "Jaswanth",
+      "details": "User logged in as faculty",
+      "created_at": "2026-04-30T10:24:48.916Z"
+    },
+    {
+      "id": 38,
+      "action": "Create Meeting",
+      "username": "Jaswanth",
+      "details": "Scheduled meeting Student on 2026-05-05 09:00",
+      "created_at": "2026-04-30T10:26:13.177Z"
+    }
+  ]
+}

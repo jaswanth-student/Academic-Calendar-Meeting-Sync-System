@@ -1,0 +1,95 @@
+.login-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at 15% 15%, rgba(99, 102, 241, 0.34), transparent 24%),
+    radial-gradient(circle at 85% 20%, rgba(34, 211, 238, 0.2), transparent 18%),
+    linear-gradient(180deg, #2e2a72 0%, #1e1b5c 44%, #111827 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: min(500px, 100%);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 50px 150px rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(24px);
+  border-radius: 34px;
+  padding: 42px;
+  color: white;
+}
+
+.login-card h2 {
+  margin: 0;
+  font-size: 2.4rem;
+}
+
+.subtitle {
+  margin-top: 10px;
+  margin-bottom: 32px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 18px 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+.input-group input::placeholder {
+  color: transparent;
+}
+
+.input-group label {
+  position: absolute;
+  left: 20px;
+  top: 18px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.98rem;
+  transition: transform 0.2s ease, font-size 0.2s ease, top 0.2s ease;
+  pointer-events: none;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: -10px;
+  transform: translateY(-2px);
+  font-size: 0.82rem;
+  color: #c7d2fe;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 18px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 18px 60px rgba(79, 70, 229, 0.28);
+}
+
+.login-card button:hover {
+  filter: brightness(1.08);
+}
+
+.footer-text {
+  margin-top: 24px;
+  opacity: 0.82;
+}
+
+.login-error {
+  margin-top: 16px;
+  color: #fecaca;
+  font-weight: 600;
+}
+

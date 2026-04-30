@@ -1,0 +1,377 @@
+.calendar-container {
+  padding: 36px;
+  display: grid;
+  gap: 30px;
+  background: linear-gradient(180deg, rgba(238, 242, 255, 0.7), rgba(248, 250, 255, 0.98));
+}
+
+.calendar-header,
+.calendar-toolbar,
+.calendar-summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+}
+
+.calendar-header h1 {
+  margin: 0;
+  font-size: 2.8rem;
+}
+
+.calendar-header p {
+  margin: 8px 0 0;
+  color: #475569;
+  max-width: 760px;
+}
+
+.calendar-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.calendar-actions button,
+.import-button {
+  background: linear-gradient(135deg, #4338ca, #7c3aed);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(67, 56, 202, 0.22);
+  padding: 14px 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.import-button {
+  cursor: pointer;
+}
+
+.calendar-toolbar {
+  gap: 14px;
+}
+
+.calendar-toolbar button {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  color: #334155;
+  padding: 14px 20px;
+  border-radius: 18px;
+  cursor: pointer;
+}
+
+.calendar-toolbar button.active {
+  background: linear-gradient(135deg, #4338ca, #7c3aed);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 18px 40px rgba(67, 56, 202, 0.18);
+}
+
+.calendar-layout {
+  display: grid;
+  grid-template-columns: 1.9fr 1.1fr;
+  gap: 28px;
+}
+
+.calendar-panel,
+.event-panel {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 32px;
+  box-shadow: 0 26px 90px rgba(15, 23, 42, 0.12);
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.week-view {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.week-day-card,
+.day-view,
+.holiday-panel,
+.event-form,
+.holiday-list {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 26px;
+  padding: 24px;
+}
+
+.week-day-card h4,
+.day-view h3,
+.event-panel h2,
+.event-panel h3 {
+  margin: 0 0 16px;
+}
+
+.week-event-card,
+.day-event-card,
+.holiday-item,
+.event-item {
+  background: white;
+  border-radius: 22px;
+  padding: 18px;
+  margin-top: 16px;
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.day-event-card {
+  flex-wrap: wrap;
+}
+
+.event-form label,
+.semester-grid label {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.event-form input,
+.event-form select,
+.semester-grid input,
+.holiday-form input,
+.event-panel input,
+.event-form textarea {
+  width: 100%;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: rgba(255, 255, 255, 0.96);
+  color: #0f172a;
+}
+
+.event-form button,
+.small-button {
+  width: 100%;
+  background: linear-gradient(135deg, #4338ca, #7c3aed);
+  color: white;
+  padding: 16px 18px;
+  border-radius: 22px;
+  cursor: pointer;
+  box-shadow: 0 18px 45px rgba(67, 56, 202, 0.18);
+}
+
+.holiday-form {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.holiday-list {
+  margin-top: 26px;
+}
+
+.holiday-item {
+  justify-content: space-between;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.holiday-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.holiday-actions button {
+  border: none;
+  border-radius: 18px;
+  background: #4338ca;
+  color: white;
+  padding: 12px 18px;
+  cursor: pointer;
+}
+
+.holiday-actions button.delete {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+}
+
+.event-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+event-actions button,
+.event-item button {
+  border: none;
+  border-radius: 18px;
+  background: #4338ca;
+  color: white;
+  padding: 12px 16px;
+  cursor: pointer;
+}
+
+.event-actions button.delete,
+.event-item button.delete {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+}
+
+.success-msg {
+  margin-top: 14px;
+  color: #15803d;
+  font-weight: 700;
+}
+
+.holiday-note {
+  margin-top: 12px;
+  color: #475569;
+  font-size: 0.96rem;
+}
+
+.empty {
+  color: #64748b;
+}
+
+.day-dot {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 26px;
+  width: 26px;
+  border-radius: 50%;
+  background: #4338ca;
+  color: white;
+  font-size: 12px;
+  margin-left: 6px;
+}
+
+.holiday-dot {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 18px;
+  min-width: 18px;
+  border-radius: 50%;
+  background: #f59e0b;
+  color: white;
+  font-size: 10px;
+  padding: 0 6px;
+}
+
+.holiday-banner {
+  background: #fef3c7;
+  border: 1px solid #fbbf24;
+  border-radius: 18px;
+  padding: 14px 18px;
+  margin-bottom: 18px;
+  color: #92400e;
+}
+
+.holiday-day-section {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 22px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.holiday-day-section h4 {
+  margin: 0 0 10px;
+  color: #b45309;
+}
+
+.holiday-event-card {
+  border: 1px solid #fcd34d;
+  background: #fff7ed;
+}
+
+.holiday-tile {
+  background: #fef3c7 !important;
+  color: #92400e !important;
+}
+
+.busy-day {
+  background: #fda4af !important;
+  color: #7f1d1d !important;
+}
+
+.event-day {
+  background: #bae6fd !important;
+  color: #0c4a6e !important;
+}
+
+.calendar-summary {
+  gap: 24px;
+}
+
+.calendar-summary div {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 24px 50px rgba(15, 23, 42, 0.06);
+  color: var(--text);
+}
+
+.calendar-summary h3 {
+  margin: 0 0 12px;
+}
+
+.react-calendar,
+.react-calendar * {
+  color: var(--text);
+}
+
+.react-calendar__navigation button,
+.react-calendar__month-view__weekdays__weekday,
+.react-calendar__tile {
+  color: #334155;
+}
+
+.react-calendar__tile--active,
+.react-calendar__tile--hasActive {
+  background: #4338ca !important;
+  color: white !important;
+}
+
+.react-calendar__tile--now {
+  background: rgba(67, 56, 202, 0.12);
+  color: #1e293b !important;
+}
+
+.calendar-panel,
+.event-panel,
+.week-day-card,
+.day-view,
+.holiday-panel,
+.event-form,
+.holiday-list,
+.calendar-summary div,
+.week-event-card,
+.day-event-card,
+.holiday-item,
+.event-item {
+  color: var(--text);
+}
+
+.react-calendar {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--text);
+}
+
+.react-calendar button {
+  color: var(--text);
+}
+
+.react-calendar__navigation button,
+.react-calendar__month-view__weekdays__weekday {
+  color: #334155;
+}
+
+.react-calendar__tile--active,
+.react-calendar__tile--hasActive {
+  background: #4338ca !important;
+  color: white !important;
+}
+
+.react-calendar__tile--now {
+  background: rgba(67, 56, 202, 0.12);
+  color: #1e293b !important;
+}
+
